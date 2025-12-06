@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+#shelf-container {
+  position: relative;
+  width: 100%;
+  max-width: 1080px;
+  height: 100vh;           /* viewport height */
+  margin: 0 auto;
+  overflow-y: auto;         /* allows scrolling vertically */
+  -webkit-overflow-scrolling: touch; /* smooth scroll on iOS */
+}
+
+#shelf-bg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+/* The area where toys will be placed */
+#shelf-area {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Toy menu at bottom */
+#toy-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Toys in the menu */
+.menu-toy {
+  width: 70px;
+  height: 70px;
+  margin: 5px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.menu-toy:hover {
+  transform: scale(1.1);
+}
+
+/* Placed toys */
+.placed-toy {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  cursor: grab;
+}
+
+/* Input and buttons */
+#save-shelf, #share-shelf, #shelf-name {
+  margin: 10px;
+  padding: 5px 10px;
+  font-size: 16px;
+}
